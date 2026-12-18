@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "bi-migration-quicksight"
+version = "0.1.0"
+description = "BI migration toolkit for legacy dashboards to a cloud BI target: inventory, complexity scoring, wave planning, visual mapping, dataset readiness and parity validation"
+requires-python = ">=3.10"
+dependencies = []
+[project.scripts]
+bi-migration = "bi_migration.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

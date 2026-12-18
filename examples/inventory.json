@@ -1,0 +1,36 @@
+[
+  {
+    "dashboard_id": "dash-ex1",
+    "name": "Sales Dashboard Example",
+    "source_tool": "tableau",
+    "domain": "sales",
+    "dataset": "sales_daily",
+    "monthly_views": 800,
+    "critical": true,
+    "visuals": [
+      "bar_chart",
+      "line_chart",
+      "kpi_card"
+    ],
+    "calc_fields": 6,
+    "data_sources": 2,
+    "custom_sql": false,
+    "row_level_security": true
+  },
+  {
+    "dashboard_id": "dash-ex2",
+    "name": "Operations Dashboard Example",
+    "source_tool": "qlik",
+    "domain": "operations",
+    "dataset": "ops_daily",
+    "monthly_views": 10,
+    "critical": false,
+    "visuals": [
+      "table"
+    ],
+    "calc_fields": 0,
+    "data_sources": 1,
+    "custom_sql": false,
+    "row_level_security": false
+  }
+]

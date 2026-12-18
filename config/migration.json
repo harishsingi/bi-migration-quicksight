@@ -1,0 +1,13 @@
+{
+  "source_tools": [
+    "tableau",
+    "qlik"
+  ],
+  "target_tool": "quicksight",
+  "retire_max_monthly_views": 20,
+  "parity_tolerance_pct": 0.5,
+  "parity_warn_pct": 0.1,
+  "max_quarantine_rate": 0.2,
+  "wave_capacity": 12,
+  "effort_points_per_complexity": 0.4
+}
